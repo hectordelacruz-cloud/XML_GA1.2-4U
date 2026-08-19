@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding ="UTF-8"?>
+<!-- Hector Daniel De La Cruz Chicoj -->
+    
+<TarjetasGraficas>
+    <TarjetaGrafica1>
+        <Fabricante>NVIDIA</Fabricante> <!-- Fabricante - HDADLCC-->
+        <Modelo>GeForce RTX 4090</Modelo> <!-- Modelo - HDADLCC-->
+        <MemoriaVRAM>24 GB GDDR6X</MemoriaVRAM> <!-- Memoria VRAM - HDADLCC-->
+        <ResolucionMaxima>7680 x 4320 pixels</ResolucionMaxima> <!-- Resolucion Maxima - HDADLCC-->
+        <PuertosDeConexion> <!-- Puertos de Conexion - HDADLCC-->
+            <Puerto1>1x HDMI 2.1a</Puerto1>
+            <Puerto2>3x DisplayPort 1.4a</Puerto2>
+        </PuertosDeConexion>
+    </TarjetaGrafica1>
+
+    <TarjetaGrafica2>
+        <Fabricante>AMD</Fabricante> <!-- Fabricante - HDADLCC-->
+        <Modelo>Radeon RX 7900 XTX</Modelo> <!-- Modelo - HDADLCC-->
+        <MemoriaVRAM>24 GB GDDR6</MemoriaVRAM> <!-- Memoria VRAM - HDADLCC-->
+        <ResolucionMaxima>7680 x 4320 pixels</ResolucionMaxima> <!-- Resolucion Maxima - HDADLCC-->
+        <PuertosDeConexion> <!-- Puertos de Conexion - HDADLCC-->
+            <Puerto1>1x HDMI 2.1</Puerto1>
+            <Puerto2>2x DisplayPort 2.1</Puerto2>
+            <Puerto3>1x USB Type-C</Puerto3>
+        </PuertosDeConexion>
+    </TarjetaGrafica2>
+
+    <TarjetaGrafica3>
+        <Fabricante>NVIDIA</Fabricante> <!-- Fabricante - HDADLCC-->
+        <Modelo>GeForce RTX 4070 Super</Modelo> <!-- Modelo - HDADLCC-->
+        <MemoriaVRAM>12 GB GDDR6X</MemoriaVRAM> <!-- Memoria VRAM - HDADLCC-->
+        <ResolucionMaxima>7680 x 4320 pixels</ResolucionMaxima> <!-- Resolucion Maxima - HDADLCC-->
+        <PuertosDeConexion> <!-- Puertos de Conexion - HDADLCC-->
+            <Puerto1>1x HDMI 2.1a</Puerto1>
+            <Puerto2>3x DisplayPort 1.4a</Puerto2>
+        </PuertosDeConexion>
+    </TarjetaGrafica3>
+
+    <TarjetaGrafica4>
+        <Fabricante>Intel</Fabricante> <!-- Fabricante - HDADLCC-->
+        <Modelo>Arc A770</Modelo> <!-- Modelo - HDADLCC-->
+        <MemoriaVRAM>16 GB GDDR6</MemoriaVRAM> <!-- Memoria VRAM - HDADLCC-->
+        <ResolucionMaxima>7680 x 4320 pixels</ResolucionMaxima> <!-- Resolucion Maxima - HDADLCC-->
+        <PuertosDeConexion> <!-- Puertos de Conexion - HDADLCC-->
+            <Puerto1>1x HDMI 2.1</Puerto1>
+            <Puerto2>3x DisplayPort 2.0</Puerto2>
+        </PuertosDeConexion>
+    </TarjetaGrafica4>
+
+    <TarjetaGrafica5>
+        <Fabricante>AMD</Fabricante> <!-- Fabricante - HDADLCC-->
+        <Modelo>Radeon RX 6700 XT</Modelo> <!-- Modelo - HDADLCC-->
+        <MemoriaVRAM>12 GB GDDR6</MemoriaVRAM> <!-- Memoria VRAM - HDADLCC-->
+        <ResolucionMaxima>7680 x 4320 pixels</ResolucionMaxima> <!-- Resolucion Maxima - HDADLCC-->
+        <PuertosDeConexion> <!-- Puertos de Conexion - HDADLCC-->
+            <Puerto1>1x HDMI 2.1</Puerto1>
+            <Puerto2>3x DisplayPort 1.4 con DSC</Puerto2>
+        </PuertosDeConexion>
+    </TarjetaGrafica5>
+</TarjetasGraficas>

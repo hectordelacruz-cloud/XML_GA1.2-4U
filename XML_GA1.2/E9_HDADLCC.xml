@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding ="UTF-8"?>
+<!-- Hector Daniel De La Cruz Chicoj -->
+
+<ProyectosDeDesarrolloDeSoftware>
+    <Proyecto1>
+        <NombreDelProyecto>Plataforma de E-Learning</NombreDelProyecto> <!-- Nombre del Proyecto - HDADLCC-->
+        <Objetivos> <!-- Objetivos - HDADLCC-->
+            <Objetivo1>Desarrollar una plataforma interactiva para cursos en línea</Objetivo1>
+            <Objetivo2>Implementar transmisión de video en tiempo real</Objetivo2>
+            <Objetivo3>Integrar sistema de evaluaciones automáticas</Objetivo3>
+        </Objetivos>
+        <TecnologiasUtilizadas> <!-- Tecnologías Utilizadas - HDADLCC-->
+            <Tecnologia1>React.js</Tecnologia1>
+            <Tecnologia2>Node.js</Tecnologia2>
+            <Tecnologia3>PostgreSQL</Tecnologia3>
+            <Tecnologia4>AWS S3</Tecnologia4>
+        </TecnologiasUtilizadas>
+        <MiembrosDelEquipo> <!-- Miembros del Equipo - HDADLCC-->
+            <Miembro1>Diego De Leon (Líder de Proyecto)</Miembro1>
+            <Miembro2>Abigail De Leon (Desarrolladora Frontend)</Miembro2>
+            <Miembro3>Cesar Hernández (Desarrollador Backend)</Miembro3>
+        </MiembrosDelEquipo>
+        <FechaDeEntrega>15/11/2024</FechaDeEntrega> <!-- Fecha de Entrega - HDADLCC-->
+    </Proyecto1>
+
+    <Proyecto2>
+        <NombreDelProyecto>Aplicación Móvil de Finanzas Personales</NombreDelProyecto> <!-- Nombre del Proyecto - HDADLCC-->
+        <Objetivos> <!-- Objetivos - HDADLCC-->
+            <Objetivo1>Facilitar el control de ingresos y gastos diarios</Objetivo1>
+            <Objetivo2>Generar reportes gráficos de presupuesto mensual</Objetivo2>
+        </Objetivos>
+        <TecnologiasUtilizadas> <!-- Tecnologías Utilizadas - HDADLCC-->
+            <Tecnologia1>Flutter</Tecnologia1>
+            <Tecnologia2>Firebase</Tecnologia2>
+            <Tecnologia3>Dart</Tecnologia3>
+        </TecnologiasUtilizadas>
+        <MiembrosDelEquipo> <!-- Miembros del Equipo - HDADLCC-->
+            <Miembro1>Byron Bolaj (Diseñadora UX/UI)</Miembro1>
+            <Miembro2>Andersson Cuc (Desarrollador Mobile)</Miembro2>
+        </MiembrosDelEquipo>
+        <FechaDeEntrega>20/12/2024</FechaDeEntrega> <!-- Fecha de Entrega - HDADLCC-->
+    </Proyecto2>
+
+    <Proyecto3>
+        <NombreDelProyecto>Sistema de Gestión de Inventario</NombreDelProyecto> <!-- Nombre del Proyecto - HDADLCC-->
+        <Objetivos> <!-- Objetivos - HDADLCC-->
+            <Objetivo1>Automatizar el rastreo de stock en múltiples almacenes</Objetivo1>
+            <Objetivo2>Integrar alertas automáticas de reabastecimiento</Objetivo2>
+        </Objetivos>
+        <TecnologiasUtilizadas> <!-- Tecnologías Utilizadas - HDADLCC-->
+            <Tecnologia1>Python</Tecnologia1>
+            <Tecnologia2>Django</Tecnologia2>
+            <Tecnologia3>MySQL</Tecnologia3>
+            <Tecnologia4>Docker</Tecnologia4>
+        </TecnologiasUtilizadas>
+        <MiembrosDelEquipo> <!-- Miembros del Equipo - HDADLCC-->
+            <Miembro1>Gabriel Cabrera (Desarrollador Full Stack)</Miembro1>
+            <Miembro2>Mark Galindo (QA Tester)</Miembro2>
+        </MiembrosDelEquipo>
+        <FechaDeEntrega>10/02/2025</FechaDeEntrega> <!-- Fecha de Entrega - HDADLCC-->
+    </Proyecto3>
+
+    <Proyecto4>
+        <NombreDelProyecto>Portal de Telemedicina</NombreDelProyecto> <!-- Nombre del Proyecto - HDADLCC-->
+        <Objetivos> <!-- Objetivos - HDADLCC-->
+            <Objetivo1>Permitir agendamiento de citas médicas virtuales</Objetivo1>
+            <Objetivo2>Gestión segura de expedientes médicos digitales</Objetivo2>
+        </Objetivos>
+        <TecnologiasUtilizadas> <!-- Tecnologías Utilizadas - HDADLCC-->
+            <Tecnologia1>Angular</Tecnologia1>
+            <Tecnologia2>.NET Core</Tecnologia2>
+            <Tecnologia3>SQL Server</Tecnologia3>
+            <Tecnologia4>WebRTC</Tecnologia4>
+        </TecnologiasUtilizadas>
+        <MiembrosDelEquipo> <!-- Miembros del Equipo - HDADLCC-->
+            <Miembro1>Roberto Díaz (Arquitecto de Software)</Miembro1>
+            <Miembro2>Elena Fuentes (Desarrolladora Backend)</Miembro2>
+            <Miembro3>Javier Ruiz (Especialista en Ciberseguridad)</Miembro3>
+        </MiembrosDelEquipo>
+        <FechaDeEntrega>05/04/2025</FechaDeEntrega> <!-- Fecha de Entrega - HDADLCC-->
+    </Proyecto4>
+
+    <Proyecto5>
+        <NombreDelProyecto>Sistema de Reconocimiento Facial para Seguridad</NombreDelProyecto> <!-- Nombre del Proyecto - HDADLCC-->
+        <Objetivos> <!-- Objetivos - HDADLCC-->
+            <Objetivo1>Identificar personal autorizado mediante cámaras de seguridad</Objetivo1>
+            <Objetivo2>Generar registros de acceso en tiempo real con baja latencia</Objetivo2>
+        </Objetivos>
+        <TecnologiasUtilizadas> <!-- Tecnologías Utilizadas - HDADLCC-->
+            <Tecnologia1>Python</Tecnologia1>
+            <Tecnologia2>OpenCV</Tecnologia2>
+            <Tecnologia3>TensorFlow</Tecnologia3>
+            <Tecnologia4>FastAPI</Tecnologia4>
+        </TecnologiasUtilizadas>
+        <MiembrosDelEquipo> <!-- Miembros del Equipo - HDADLCC-->
+            <Miembro1>Gabriel Torres (Ingeniero en IA)</Miembro1>
+            <Miembro2>Patricia Vega (Desarrolladora Python)</Miembro2>
+        </MiembrosDelEquipo>
+        <FechaDeEntrega>30/05/2025</FechaDeEntrega> <!-- Fecha de Entrega - HDADLCC-->
+    </Proyecto5>
+</ProyectosDeDesarrolloDeSoftware>

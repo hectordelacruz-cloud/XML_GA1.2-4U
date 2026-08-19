@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding ="UTF-8"?>
+<!-- Hector Daniel De La Cruz Chicoj -->
+
+<Sopas>
+    <Sopa1>
+        <Nombre>Sopa de Pollo con Verduras</Nombre> <!-- Nombre - HDADLCC-->
+        <Ingredientes> <!-- Listado de ingredientes - HDADLCC-->
+            <Ingrediente1>500g de pechuga de pollo deshebrada</Ingrediente1>
+            <Ingrediente2>2 zanahorias cortadas en rodajas</Ingrediente2>
+            <Ingrediente3>2 papas medianas en cubos</Ingrediente3>
+            <Ingrediente4>1 litro de caldo de pollo</Ingrediente4>
+            <Ingrediente5>1/2 taza de cilantro fresco picado</Ingrediente5>
+        </Ingredientes>
+        <Instrucciones> <!-- Pasos de preparacion - HDADLCC-->
+            <Paso1>Hervir el caldo de pollo en una olla grande</Paso1>
+            <Paso2>Agregar las zanahorias y las papas hasta que estén suaves</Paso2>
+            <Paso3>Incorporar el pollo deshebrado y cocinar por 10 minutos más</Paso3>
+        </Instrucciones>
+        <TiempoDePreparacion>40 minutos</TiempoDePreparacion> <!-- Tiempo de preparacion - HDADLCC-->
+        <Sabor>Salado</Sabor> <!-- Sabor - HDADLCC-->
+    </Sopa1>
+
+    <Sopa2>
+        <Nombre>Sopa de Tomate Rostizado</Nombre> <!-- Nombre - HDADLCC-->
+        <Ingredientes> <!-- Listado de ingredientes - HDADLCC-->
+            <Ingrediente1>1 kg de tomates maduros</Ingrediente1>
+            <Ingrediente2>1 cabeza de ajo horneada</Ingrediente2>
+            <Ingrediente3>1/2 taza de crema de leche</Ingrediente3>
+            <Ingrediente4>2 cucharadas de aceite de oliva</Ingrediente4>
+            <Ingrediente5>Hojas de albahaca fresca</Ingrediente5>
+        </Ingredientes>
+        <Instrucciones> <!-- Pasos de preparacion - HDADLCC-->
+            <Paso1>Rostizar los tomates y ajos en el horno a 200°C por 25 minutos</Paso1>
+            <Paso2>Licuar los tomates rostizados con los ajos y el aceite de oliva</Paso2>
+            <Paso3>Calentar la mezcla en una olla, integrar la crema de leche y servir</Paso3>
+        </Instrucciones>
+        <TiempoDePreparacion>35 minutos</TiempoDePreparacion> <!-- Tiempo de preparacion - HDADLCC-->
+        <Sabor>ácidos y dulces</Sabor> <!-- Sabor - HDADLCC-->
+    </Sopa2>
+
+    <Sopa3>
+        <Nombre>Sopa de Cebolla Francesa</Nombre> <!-- Nombre - HDADLCC-->
+        <Ingredientes> <!-- Listado de ingredientes - HDADLCC-->
+            <Ingrediente1>4 cebollas grandes cortadas en plumas</Ingrediente1>
+            <Ingrediente2>50g de mantequilla</Ingrediente2>
+            <Ingrediente3>1 litro de caldo de res</Ingrediente3>
+            <Ingrediente4> Rebanadas de pan baguete tostado</Ingrediente4>
+            <Ingrediente5>150g de queso Gruyère rallado</Ingrediente5>
+        </Ingredientes>
+        <Instrucciones> <!-- Pasos de preparacion - HDADLCC-->
+            <Paso1>Caramelizar las cebollas en una olla con mantequilla a fuego lento</Paso1>
+            <Paso2>Agregar el caldo de res y cocinar a fuego lento durante 20 minutos</Paso2>
+            <Paso3>Servir en tazas para horno, colocar el pan tostado, cubrir con queso y gratinar</Paso3>
+        </Instrucciones>
+        <TiempoDePreparacion>50 minutos</TiempoDePreparacion> <!-- Tiempo de preparacion - HDADLCC-->
+        <Sabor>Intenso, dulce y ahumado</Sabor> <!-- Sabor - HDADLCC-->
+    </Sopa3>
+
+    <Sopa4>
+        <Nombre>Crema de Champiñones</Nombre> <!-- Nombre - HDADLCC-->
+        <Ingredientes> <!-- Listado de ingredientes - HDADLCC-->
+            <Ingrediente1>500g de champiñones frescos laminados</Ingrediente1>
+            <Ingrediente2>1/2 cebolla picada</Ingrediente2>
+            <Ingrediente3>2 dientes de ajo finamente picados</Ingrediente3>
+            <Ingrediente4>2 tazas de caldo de verduras</Ingrediente4>
+            <Ingrediente5>1 taza de leche evaporada</Ingrediente5>
+        </Ingredientes>
+        <Instrucciones> <!-- Pasos de preparacion - HDADLCC-->
+            <Paso1>Sofreír la cebolla, el ajo y los champiñones hasta que doren</Paso1>
+            <Paso2>Licuar la mitad de los champiñones con el caldo de verduras</Paso2>
+            <Paso3>Verter en la olla junto con la leche evaporada y cocinar hasta espesar</Paso3>
+        </Instrucciones>
+        <TiempoDePreparacion>30 minutos</TiempoDePreparacion> <!-- Tiempo de preparacion - HDADLCC-->
+        <Sabor>Suave, terroso y cremoso</Sabor> <!-- Sabor - HDADLCC-->
+    </Sopa4>
+
+    <Sopa5>
+        <Nombre>Sopa Miso Tradicional</Nombre> <!-- Nombre - HDADLCC-->
+        <Ingredientes> <!-- Listado de ingredientes - HDADLCC-->
+            <Ingrediente1>4 tazas de caldo Dashi</Ingrediente1>
+            <Ingrediente2>3 cucharadas de pasta de Miso</Ingrediente2>
+            <Ingrediente3>150g de queso Tofu cortado en cubitos</Ingrediente3>
+            <Ingrediente4>1/2 taza de algas Wakame deshidratadas</Ingrediente4>
+            <Ingrediente5>2 cebollines picados finamente</Ingrediente5>
+        </Ingredientes>
+        <Instrucciones> <!-- Pasos de preparacion - HDADLCC-->
+            <Paso1>Calentar el caldo Dashi sin dejar que llegue a hervir completamente</Paso1>
+            <Paso2>Disolver la pasta de Miso en una taza de caldo caliente e incorporarla a la olla</Paso2>
+            <Paso3>Añadir el tofu, las algas Wakame y decorar con cebollín antes de servir</Paso3>
+        </Instrucciones>
+        <TiempoDePreparacion>15 minutos</TiempoDePreparacion> <!-- Tiempo de preparacion - HDADLCC-->
+        <Sabor>ligero y salino</Sabor> <!-- Sabor - HDADLCC-->
+    </Sopa5>
+</Sopas>

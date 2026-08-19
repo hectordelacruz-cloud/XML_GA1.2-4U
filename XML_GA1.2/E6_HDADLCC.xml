@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding ="UTF-8"?>
+<!-- Hector Daniel De La Cruz Chicoj -->
+
+<Enseladas>
+    <Ensalada1>
+        <Nombre>Ensalada César con Pollo</Nombre> <!-- Nombre de la ensalada - HDADLCC-->
+        <Ingredientes> <!-- Listado de ingredientes - HDADLCC-->
+            <Ingrediente1>1/4 De lechuga lavada y troceada</Ingrediente1>
+            <Ingrediente2>150g de pechuga de pollo a la plancha en tiras</Ingrediente2>
+            <Ingrediente3>1/2 taza de crutones de pan</Ingrediente3>
+            <Ingresiente4>50g de queso parmesano rallado</Ingresiente4>
+            <Ingrediente5>3 cucharadas de aderezo César</Ingrediente5>
+        </Ingredientes>
+        <Instrucciones> <!-- Pasos de preparacion - HDADLCC-->
+            <Paso1>Colocar la lechuga romana como base en un tazón grande</Paso1>
+            <Paso2>Agregar las tiras de pollo a la plancha y los crutones</Paso2>
+            <Paso3>Añadir el aderezo César, mezclar bien y hecharle el queso parmesano por encima</Paso3>
+        </Instrucciones>
+        <Calorias>450 kcal</Calorias> <!-- Cantidad de calorias - HDADLCC-->
+        <TipoDeEnsalada>Plato Fuerte</TipoDeEnsalada> <!-- Tipo de ensalada - HDADLCC-->
+    </Ensalada1>
+
+    <Ensalada2>
+        <Nombre>Ensalada Griega Tradicional</Nombre> <!-- Nombre de la ensalada - HDADLCC-->
+        <Ingredientes> <!-- Listado de ingredientes - HDADLCC-->
+            <Ingrediente1>2 tomates maduros picados en cubos</Ingrediente1>
+            <Ingrediente2>1 pepino grande cortado en rodajas</Ingrediente2>
+            <Ingrediente3>100g de queso feta en dados</Ingrediente3>
+            <Ingrediente4>1/4 de taza de aceitunas negras</Ingrediente4>
+            <Ingrediente5>1/2 cebolla morada cortada en plumas</Ingrediente5>
+            <Ingrediente6>2 cucharadas de aceite de oliva virgen extra y orégano</Ingrediente6>
+        </Ingredientes>
+        <Instrucciones> <!-- Pasos de preparacion - HDADLCC-->
+            <Paso1>Mezclar el tomate, el pepino y la cebolla morada en un recipiente</Paso1>
+            <Paso2>Incorporar las aceitunas negras y los dados de queso feta</Paso2>
+            <Paso3>Aliñar con el aceite de oliva virgen extra y espolvorear orégano al gusto</Paso3>
+        </Instrucciones>
+        <Calorias>280 kcal</Calorias> <!-- Cantidad de calorias - HDADLCC-->
+        <TipoDeEnsalada>Entrada / Acompañamiento</TipoDeEnsalada> <!-- Tipo de ensalada - HDADLCC-->
+    </Ensalada2>
+
+    <Ensalada3>
+        <Nombre>Ensalada Caprese</Nombre> <!-- Nombre de la ensalada - HDADLCC-->
+        <Ingredientes> <!-- Listado de ingredientes - HDADLCC-->
+            <Ingrediente1>2 tomates maduros grandes en rodajas</Ingrediente1>
+            <Ingrediente2>200g de queso mozzarella fresco en rodajas</Ingrediente2>
+            <Ingrediente3>1 manojo de hojas de albahaca fresca</Ingrediente3>
+            <Ingrediente4>2 cucharadas de aceite de oliva</Ingrediente4>
+            <Ingrediente5>1 cucharada de vinagre balsámico y sal al gusto</Ingrediente5>
+        </Ingredientes>
+        <Instrucciones> <!-- Pasos de preparacion - HDADLCC-->
+            <Paso1>Intercalar rodajas de tomate y queso mozzarella en un plato plano</Paso1>
+            <Paso2>Colocar hojas de albahaca fresca entre cada rodaja</Paso2>
+            <Paso3>Rociar con aceite de oliva, reducción de vinagre balsámico y una pizca de sal</Paso3>
+        </Instrucciones>
+        <Calorias>220 kcal</Calorias> <!-- Cantidad de calorias - HDADLCC-->
+        <TipoDeEnsalada>Entrada</TipoDeEnsalada> <!-- Tipo de ensalada - HDADLCC-->
+    </Ensalada3>
+
+    <Ensalada4>
+        <Nombre>Ensalada Waldorf</Nombre> <!-- Nombre de la ensalada - HDADLCC-->
+        <Ingredientes> <!-- Listado de ingredientes - HDADLCC-->
+            <Ingrediente1>2 manzanas verdes cortadas en cubos</Ingrediente1>
+            <Ingrediente2>1 taza de apio picado en rodajas finas</Ingrediente2>
+            <Ingrediente3>1/2 taza de nueces picadas</Ingrediente3>
+            <Ingrediente4>1/2 taza de uvas frescas en mitades</Ingrediente4>
+            <Ingrediente5>3 cucharadas de mayonesa ligera o yogur griego</Ingrediente5>
+        </Ingredientes>
+        <Instrucciones> <!-- Pasos de preparacion - HDADLCC-->
+            <Paso1>Mezclar los cubos de manzana con el apio picado en un recipiente</Paso1>
+            <Paso2>Agregar las nueces picadas y las uvas</Paso2>
+            <Paso3>Incorporar la mayonesa o yogur griego mezclando suavemente hasta integrar</Paso3>
+        </Instrucciones>
+        <Calorias>320 kcal</Calorias> <!-- Cantidad de calorias - HDADLCC-->
+        <TipoDeEnsalada>Acompañamiento / Dulce</TipoDeEnsalada> <!-- Tipo de ensalada - HDADLCC-->
+    </Ensalada4>
+
+    <Ensalada5>
+        <Nombre>Ensalada Quinoa y Aguacate</Nombre> <!-- Nombre de la ensalada - HDADLCC-->
+        <Ingredientes> <!-- Listado de ingredientes - HDADLCC-->
+            <Ingrediente1>1 taza de quinoa cocida y fría</Ingrediente1>
+            <Ingrediente2>1 aguacate maduro en cubos</Ingrediente2>
+            <Ingrediente3>1/2 taza de maíz dulce</Ingrediente3>
+            <Ingrediente4>1/2 taza de frijoles negros cocidos</Ingrediente4>
+            <Ingrediente5>1/4 de taza de cilantro fresco picado</Ingrediente5>
+            <Ingrediente6>Jugo de 1 limón y 2 cucharadas de aceite de oliva</Ingrediente6>
+        </Ingredientes>
+        <Instrucciones> <!-- Pasos de preparacion - HDADLCC-->
+            <Paso1>En un bowl grande, combinar la quinoa cocida con el maíz y los frijoles negros</Paso1>
+            <Paso2>Añadir suavemente los cubos de aguacate y el cilantro picado</Paso2>
+            <Paso3>Aderezar con el jugo de limón, aceite de oliva, sal y pimienta al gusto</Paso3>
+        </Instrucciones>
+        <Calorias>380 kcal</Calorias> <!-- Cantidad de calorias - HDADLCC-->
+        <TipoDeEnsalada>Vegetariana / Saludable</TipoDeEnsalada> <!-- Tipo de ensalada - HDADLCC-->
+    </Ensalada5>
+</Enseladas>
